@@ -1,0 +1,5 @@
+// Top-level build file. CodeAssist reads these scripts without running Gradle;
+// Android Studio can open the same project (it needs the plugin line below).
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

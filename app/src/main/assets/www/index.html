@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Pocket Reader</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <!-- the library -->
+  <div id="library">
+    <header class="topbar bar">
+      <h1>Library</h1>
+      <button id="searchBtn" class="icon" title="Search">⌕</button>
+      <button id="addBtn" class="icon" title="Add books">＋</button>
+      <button id="menuBtn" class="icon" title="Sections and voices">⋮</button>
+    </header>
+    <nav id="chips" class="chips-row"></nav>
+    <div id="continue" hidden></div>
+    <div id="scroller"></div>
+    <div id="emptyLib" hidden>
+      <div class="empty-card">
+        <h2>Your bookshelf is empty</h2>
+        <p>Add EPUB, PDF, LIT or text books with <b>＋</b>. Make sections (Fantasy, Horror…) from <b>⋮</b>, tag a book with one, and it moves onto that shelf by itself.</p>
+        <button class="primary" id="emptyAdd">Add books…</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- search -->
+  <div id="search" hidden>
+    <div class="search-bar bar">
+      <button class="icon" id="searchClose">‹</button>
+      <input id="searchInput" type="search" placeholder="Title, author or section" autocomplete="off">
+    </div>
+    <div class="chips search-fields">
+      <button data-f="all" class="on">Everything</button><button data-f="title">Title</button><button data-f="author">Author</button><button data-f="category">Section</button>
+    </div>
+    <div id="searchCats" class="chips-row"></div>
+    <div id="results"></div>
+  </div>
+
+  <!-- the open book -->
+  <div id="reader" hidden></div>
+
+  <div id="exportBar" hidden>
+    <div class="ex-row"><b class="ex-title"></b><button class="ex-stop small">Stop</button></div>
+    <div class="ex-track"><div class="ex-fill"></div></div>
+    <div class="ex-text"></div>
+  </div>
+  <div id="toast" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

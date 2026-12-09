@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#1B1410" android:pathData="M0,0h108v108h-108z" />
+    <!-- an open book -->
+    <path android:fillColor="#F3E6CC" android:pathData="M54,36c-8,-5 -18,-6 -26,-4v40c8,-2 18,-1 26,4z" />
+    <path android:fillColor="#E8D6B2" android:pathData="M54,36c8,-5 18,-6 26,-4v40c-8,-2 -18,-1 -26,4z" />
+    <path android:fillColor="#E0A85A" android:pathData="M53,36h2v40h-2z" />
+    <!-- sound waves -->
+    <path android:fillColor="#E0A85A" android:pathData="M84,46a10,10 0,0 1,0 14l-2,-2a7,7 0,0 0,0 -10z" />
+</vector>
